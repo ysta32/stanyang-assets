@@ -2,4 +2,4 @@
 
 Static assets for [stanyang.dev](https://stanyang.dev).
 
-Hero video: first 7s of "Classical Futurism" by Atelier Missor (@AtelierMissor_), used with permission.
+Footage: "Classical Futurism" by Atelier Missor (@AtelierMissor_), recut into a montage and used with permission.
